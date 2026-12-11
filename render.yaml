@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: f1-dashboard
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: F1_HOST
+        value: 0.0.0.0
+      - key: F1_WEB_DIST
+        value: /app/web/dist
+      - key: F1_CACHE_DIR
+        value: /tmp/f1-cache

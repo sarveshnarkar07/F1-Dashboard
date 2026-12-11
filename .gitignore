@@ -1,0 +1,18 @@
+f1_dashboard/app/__pycache__/*
+f1_dashboard/app/api/__pycache__/*
+f1_dashboard/app/*/__pycache__/*
+f1_dashboard/app/*/*/__pycache__/*
+f1_dashboard/env
+
+# Rust
+/target
+/apps/api/target
+/apps/api/cache
+/cache
+
+# Node
+node_modules
+/apps/web/dist
+/apps/web/node_modules
+.env
+.env.local

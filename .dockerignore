@@ -1,0 +1,15 @@
+.git
+.github
+target
+**/target
+**/node_modules
+apps/web/dist
+apps/web/.env
+apps/web/.env.local
+cache
+**/*.log
+.venv
+f1_dashboard
+f1-dashboard.py
+mobility-ps.py
+*.zip
